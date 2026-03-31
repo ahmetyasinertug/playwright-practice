@@ -1,0 +1,6 @@
+{
+  "name": "Playwright Python",
+  "image": "mcr.microsoft.com/playwright/python:latest",
+  "forwardPorts": [],
+  "postCreateCommand": "pip install playwright && playwright install"
+}
